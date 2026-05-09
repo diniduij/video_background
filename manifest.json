@@ -1,0 +1,20 @@
+{
+  "name": "video-background",
+  "label": "Video Background",
+  "type": "widget",
+  "version": "1.20.0",
+  "exbVersion": "1.20.0",
+  "author": "Custom",
+  "description": "Displays a looping, borderless, control-free MP4 video as a background.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {},
+  "translatedLocales": [
+    "en"
+  ],
+  "settingUri": "src/setting/setting.tsx",
+  "defaultSize": {
+    "width": 800,
+    "height": 450
+  }
+}
